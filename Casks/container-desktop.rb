@@ -1,9 +1,9 @@
 cask "container-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.24.1"
-  sha256 arm:   "e2e1ca5471f0a5a495fb1db67f4f27c78d546b41340e8bb200d2c6cbbbf11bf1",
-         intel: "27631bbdfc36ace1059111fd0368aa25ee7820bb230ab7723b7c65f6f3c2cb6b"
+  version "0.25.0"
+  sha256 arm:   "ca59a1c589b4bba5fea3e5809792e22dd01c5e53ad8405285755307efed69783",
+         intel: "f492cb21443ad33ace289d4f7c9d7ba4a92d5590aedbf6f745653f8279ae879a"
 
   url "https://github.com/qxsch/ContainerDesktop/releases/download/v#{version}/ContainerDesktop-#{version}-macos-#{arch}-ui.dmg"
   name "Container Desktop"

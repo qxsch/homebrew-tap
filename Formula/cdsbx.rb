@@ -1,8 +1,8 @@
 class Cdsbx < Formula
   desc "Linux microVM sandboxes on Apple's Virtualization framework"
   homepage "https://github.com/qxsch/ContainerDesktop"
-  url "https://github.com/qxsch/ContainerDesktop/releases/download/v0.24.1/cdsbx-0.24.1-macos-arm64.tar.gz"
-  sha256 "35bcc8b0ee925b0d6fee3ff8406fa16d92803fbf0f8416cad77f29a5e2bc1310"
+  url "https://github.com/qxsch/ContainerDesktop/releases/download/v0.25.0/cdsbx-0.25.0-macos-arm64.tar.gz"
+  sha256 "b740efb84f47cfad49c22a1763551bafc89077a7660ff5ea46fb3761b50f1fb1"
   license "Apache-2.0"
 
   livecheck do
