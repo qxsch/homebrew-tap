@@ -1,4 +1,4 @@
-cask "container-desktop" do
+cask "container-desktop-ui" do
   arch arm: "arm64", intel: "x64"
 
   version "0.25.0"
